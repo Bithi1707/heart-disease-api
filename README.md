@@ -1,33 +1,44 @@
-
 # Heart Disease Prediction API
 
-A Machine Learning based Heart Disease Prediction API built using FastAPI, Scikit-learn, and Docker.
+## Project Overview
+This project is a Machine Learning-based Heart Disease Prediction API built using FastAPI. It predicts the presence or absence of heart disease using patient health-related input features.
 
-## Features
-- Heart Disease Prediction
-- FastAPI REST API
-- Health Check Endpoint
-- Model Information Endpoint
-- Dockerized Application
-
-## Technologies
-- Python 3.12
+## Technologies Used
+- Python
 - FastAPI
 - Scikit-learn
 - Pandas
 - NumPy
 - Joblib
 - Docker
+- Docker Compose
+- Render
 
-## API Endpoints
+## Project Structure
+```text
+heart-disease-api/
+├── app/
+│   ├── main.py
+│   └── schemas.py
+├── model/
+│   └── heart_model.joblib
+├── data/
+│   └── heart.csv
+├── train_model.py
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
+```
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /health | API health check |
-| GET | /info | Model information |
-| POST | /predict | Heart disease prediction |
+## Installation and Local Setup
 
-## Run Locally
+Clone the repository:
+
+```bash
+git clone https://github.com/Bithi1707/heart-disease-api.git
+cd heart-disease-api
+```
 
 Install dependencies:
 
@@ -35,34 +46,52 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run application:
-
-```bash
-uvicorn app.main:app --reload
-```
-
-Open Swagger UI:
-
-http://localhost:8000/docs
-
 ## Run with Docker
 
-Build:
+Build Docker image:
 
 ```bash
 docker compose build
 ```
 
-Run:
+Run the application:
 
 ```bash
 docker compose up
 ```
 
-## Model
+## API Endpoints
 
-The project uses a trained Machine Learning classifier saved with Joblib.
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /health | Health check |
+| GET | /info | Model information |
+| POST | /predict | Heart disease prediction |
 
-## Disclaimer
+## Swagger Documentation
 
-This project is for educational purposes only and is not intended for medical diagnosis.
+Local:
+http://localhost:8000/docs
+
+Live:
+https://heart-disease-api-88vv.onrender.com/docs
+
+## Live Deployment
+
+https://heart-disease-api-88vv.onrender.com
+
+## GitHub Repository
+
+https://github.com/Bithi1707/heart-disease-api
+
+## Testing Results
+
+- Health endpoint: Successful
+- Info endpoint: Successful
+- Prediction endpoint: Successful
+
+## Deployment Platform
+
+Render (Docker-based Web Service)
+
+**Note:** This project is developed for educational purposes only and is not intended for medical diagnosis.
