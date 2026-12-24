@@ -68,21 +68,19 @@ docker compose up
 | GET | /info | Model information |
 | POST | /predict | Heart disease prediction |
 
-## Swagger Documentation
-
-Local:
-http://localhost:8000/docs
-
-Live:
-https://heart-disease-api-88vv.onrender.com/docs
-
 ## Live Deployment
 
-https://heart-disease-api-88vv.onrender.com
+**Live API:**  
+[Click Here to Open Live API](https://heart-disease-api-88vv.onrender.com)
 
-## GitHub Repository
+**Swagger UI (API Documentation):**  
+[Click Here to Open Swagger UI](https://heart-disease-api-88vv.onrender.com/docs)
 
-https://github.com/Bithi1707/heart-disease-api
+**Health Check:**  
+[Check API Health](https://heart-disease-api-88vv.onrender.com/health)
+
+**Model Information:**  
+[View Model Information](https://heart-disease-api-88vv.onrender.com/info)
 
 ## Testing Results
 
