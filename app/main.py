@@ -15,7 +15,15 @@ app = FastAPI(
     version="1.0.0"
 )
 
-
+@app.get("/")
+def home():
+    return {
+        "message": "Heart Disease Prediction API is running!",
+        "status": "success",
+        "documentation": "/docs",
+        "health": "/health",
+        "model_info": "/info"
+    }
 # 2. Load the trained model
 
 BASE_DIR = Path(__file__).resolve().parent.parent
